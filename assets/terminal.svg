@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="378" viewBox="0 0 860 378">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#512BD4"/><stop offset=".5" stop-color="#02569B"/><stop offset="1" stop-color="#61DAFB"/>
+<animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="6s" repeatCount="indefinite"/></linearGradient></defs>
+<rect x="2" y="2" width="856" height="374" rx="14" fill="url(#bg)" stroke="url(#bd)" stroke-width="2.5"/>
+<circle cx="28" cy="26" r="7" fill="#ff5f56"/><circle cx="52" cy="26" r="7" fill="#ffbd2e"/><circle cx="76" cy="26" r="7" fill="#27c93f"/>
+<text x="430.0" y="31" fill="#8b949e" font-family="Consolas,Menlo,monospace" font-size="13" text-anchor="middle">ribas@dev: ~</text>
+<line x1="2" y1="46" x2="858" y2="46" stroke="#30363d"/>
+<clipPath id="c0"><rect x="24" y="58" height="27" width="0"><animate attributeName="width" values="0;0;110;110;0" keyTimes="0;0.0333;0.0667;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
+<text clip-path="url(#c0)" x="28" y="78" font-family="Consolas,Menlo,monospace" font-size="16"><tspan fill="#27c93f" font-weight="bold">➜ </tspan><tspan fill="#61DAFB" font-weight="bold">~ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
+<clipPath id="c1"><rect x="24" y="85" height="27" width="0"><animate attributeName="width" values="0;0;429;429;0" keyTimes="0;0.0861;0.1056;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
+<text clip-path="url(#c1)" x="28" y="105" font-family="Consolas,Menlo,monospace" font-size="16" fill="#a5b4fc">Syed Mohamed Ribas  —  Full-Stack Developer</text>
+<clipPath id="c2"><rect x="24" y="112" height="27" width="0"><animate attributeName="width" values="0;0;201;201;0" keyTimes="0;0.1556;0.2178;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
+<text clip-path="url(#c2)" x="28" y="132" font-family="Consolas,Menlo,monospace" font-size="16"><tspan fill="#27c93f" font-weight="bold">➜ </tspan><tspan fill="#61DAFB" font-weight="bold">~ </tspan><tspan fill="#e6edf3">cat location.txt</tspan></text>
+<clipPath id="c3"><rect x="24" y="139" height="27" width="0"><animate attributeName="width" values="0;0;429;429;0" keyTimes="0;0.2372;0.2567;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
+<text clip-path="url(#c3)" x="28" y="159" font-family="Consolas,Menlo,monospace" font-size="16" fill="#a5b4fc">Abu Dhabi, UAE  ·  Rafik El Khoury Partners</text>
+<clipPath id="c4"><rect x="24" y="166" height="27" width="0"><animate attributeName="width" values="0;0;156;156;0" keyTimes="0;0.3067;0.3494;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
+<text clip-path="url(#c4)" x="28" y="186" font-family="Consolas,Menlo,monospace" font-size="16"><tspan fill="#27c93f" font-weight="bold">➜ </tspan><tspan fill="#61DAFB" font-weight="bold">~ </tspan><tspan fill="#e6edf3">ls ./skills</tspan></text>
+<clipPath id="c5"><rect x="24" y="193" height="27" width="0"><animate attributeName="width" values="0;0;510;510;0" keyTimes="0;0.3689;0.3883;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
+<text clip-path="url(#c5)" x="28" y="213" font-family="Consolas,Menlo,monospace" font-size="16" fill="#a5b4fc">C#   .NET   Flutter   Dart   React   Python   Docker</text>
+<clipPath id="c6"><rect x="24" y="220" height="27" width="0"><animate attributeName="width" values="0;0;219;219;0" keyTimes="0;0.4383;0.5083;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
+<text clip-path="url(#c6)" x="28" y="240" font-family="Consolas,Menlo,monospace" font-size="16"><tspan fill="#27c93f" font-weight="bold">➜ </tspan><tspan fill="#61DAFB" font-weight="bold">~ </tspan><tspan fill="#e6edf3">./current_focus.sh</tspan></text>
+<clipPath id="c7"><rect x="24" y="247" height="27" width="0"><animate attributeName="width" values="0;0;483;483;0" keyTimes="0;0.5278;0.5472;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
+<text clip-path="url(#c7)" x="28" y="267" font-family="Consolas,Menlo,monospace" font-size="16" fill="#a5b4fc">AI-powered attendance  &amp;  health tracking systems</text>
+<clipPath id="c8"><rect x="24" y="274" height="27" width="0"><animate attributeName="width" values="0;0;156;156;0" keyTimes="0;0.5972;0.6400;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
+<text clip-path="url(#c8)" x="28" y="294" font-family="Consolas,Menlo,monospace" font-size="16"><tspan fill="#27c93f" font-weight="bold">➜ </tspan><tspan fill="#61DAFB" font-weight="bold">~ </tspan><tspan fill="#e6edf3">echo $MOTTO</tspan></text>
+<clipPath id="c9"><rect x="24" y="301" height="27" width="0"><animate attributeName="width" values="0;0;565;565;0" keyTimes="0;0.6594;0.6789;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
+<text clip-path="url(#c9)" x="28" y="321" font-family="Consolas,Menlo,monospace" font-size="16" fill="#a5b4fc">Clean architecture. Secure APIs. Apps people actually use.</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.7289;0.7299;0.97;1" dur="18.0s" repeatCount="indefinite"/><text x="28" y="348" font-family="Consolas,Menlo,monospace" font-size="16"><tspan fill="#27c93f" font-weight="bold">➜ </tspan><tspan fill="#61DAFB" font-weight="bold">~ </tspan></text><rect x="64.4" y="333" width="10" height="19" fill="#61DAFB"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></g>
+</svg>
