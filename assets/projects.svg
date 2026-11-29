@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="572" viewBox="0 0 880 572">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#512BD4"/><stop offset=".5" stop-color="#61DAFB"/><stop offset="1" stop-color="#02569B"/>
+<animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="5s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<g opacity="0" transform="translate(0,25)"><animate attributeName="opacity" from="0" to="1" begin="0.0s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 25" to="0 0" begin="0.0s" dur="0.7s" fill="freeze"/>
+<clipPath id="cl0"><rect x="20" y="20" width="410" height="118" rx="12"/></clipPath>
+<rect x="20" y="20" width="410" height="118" rx="12" fill="url(#card)" stroke="url(#g)" stroke-width="2"/>
+<rect clip-path="url(#cl0)" x="-180" y="20" width="160" height="118" fill="url(#shine)"><animate attributeName="x" values="-180;680" dur="3.5s" begin="1.5s" repeatCount="indefinite"/></rect>
+<circle cx="44" cy="50" r="5" fill="#27c93f"><animate attributeName="r" values="5;8;5" dur="1.8s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.8s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="60" y="56" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Health Tracking System API</text>
+<text x="40" y="84" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">Containerised backend for tracking health data</text>
+<rect x="40" y="100" width="54" height="24" rx="12" fill="#512BD4" fill-opacity=".18" stroke="#512BD4"/><text x="67.0" y="117" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">.NET</text>
+<rect x="102" y="100" width="70" height="24" rx="12" fill="#2496ED" fill-opacity=".18" stroke="#2496ED"/><text x="137.0" y="117" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Docker</text>
+</g>
+<g opacity="0" transform="translate(0,25)"><animate attributeName="opacity" from="0" to="1" begin="0.15s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 25" to="0 0" begin="0.15s" dur="0.7s" fill="freeze"/>
+<clipPath id="cl1"><rect x="450" y="20" width="410" height="118" rx="12"/></clipPath>
+<rect x="450" y="20" width="410" height="118" rx="12" fill="url(#card)" stroke="url(#g)" stroke-width="2"/>
+<rect clip-path="url(#cl1)" x="250" y="20" width="160" height="118" fill="url(#shine)"><animate attributeName="x" values="250;1110" dur="3.5s" begin="1.9s" repeatCount="indefinite"/></rect>
+<circle cx="474" cy="50" r="5" fill="#27c93f"><animate attributeName="r" values="5;8;5" dur="1.8s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.8s" begin="0.2s" repeatCount="indefinite"/></circle>
+<text x="490" y="56" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Attendance with AI</text>
+<text x="470" y="84" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">Smart attendance system powered by AI</text>
+<rect x="470" y="100" width="38" height="24" rx="12" fill="#239120" fill-opacity=".18" stroke="#239120"/><text x="489.0" y="117" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">C#</text>
+<rect x="516" y="100" width="54" height="24" rx="12" fill="#512BD4" fill-opacity=".18" stroke="#512BD4"/><text x="543.0" y="117" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">.NET</text>
+<rect x="578" y="100" width="38" height="24" rx="12" fill="#ff6f61" fill-opacity=".18" stroke="#ff6f61"/><text x="597.0" y="117" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">AI</text>
+</g>
+<g opacity="0" transform="translate(0,25)"><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 25" to="0 0" begin="0.3s" dur="0.7s" fill="freeze"/>
+<clipPath id="cl2"><rect x="20" y="158" width="410" height="118" rx="12"/></clipPath>
+<rect x="20" y="158" width="410" height="118" rx="12" fill="url(#card)" stroke="url(#g)" stroke-width="2"/>
+<rect clip-path="url(#cl2)" x="-180" y="158" width="160" height="118" fill="url(#shine)"><animate attributeName="x" values="-180;680" dur="3.5s" begin="2.3s" repeatCount="indefinite"/></rect>
+<circle cx="44" cy="188" r="5" fill="#27c93f"><animate attributeName="r" values="5;8;5" dur="1.8s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.8s" begin="0.4s" repeatCount="indefinite"/></circle>
+<text x="60" y="194" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Site Attendance Management</text>
+<text x="40" y="222" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">Attendance tracking for on-site workforce</text>
+<rect x="40" y="238" width="38" height="24" rx="12" fill="#239120" fill-opacity=".18" stroke="#239120"/><text x="59.0" y="255" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">C#</text>
+<rect x="86" y="238" width="54" height="24" rx="12" fill="#512BD4" fill-opacity=".18" stroke="#512BD4"/><text x="113.0" y="255" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">.NET</text>
+</g>
+<g opacity="0" transform="translate(0,25)"><animate attributeName="opacity" from="0" to="1" begin="0.44999999999999996s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 25" to="0 0" begin="0.44999999999999996s" dur="0.7s" fill="freeze"/>
+<clipPath id="cl3"><rect x="450" y="158" width="410" height="118" rx="12"/></clipPath>
+<rect x="450" y="158" width="410" height="118" rx="12" fill="url(#card)" stroke="url(#g)" stroke-width="2"/>
+<rect clip-path="url(#cl3)" x="250" y="158" width="160" height="118" fill="url(#shine)"><animate attributeName="x" values="250;1110" dur="3.5s" begin="2.7s" repeatCount="indefinite"/></rect>
+<circle cx="474" cy="188" r="5" fill="#27c93f"><animate attributeName="r" values="5;8;5" dur="1.8s" begin="0.6000000000000001s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.8s" begin="0.6000000000000001s" repeatCount="indefinite"/></circle>
+<text x="490" y="194" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">.NET Auth · 4-Tier</text>
+<text x="470" y="222" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">JWT + role-based access, layered architecture</text>
+<rect x="470" y="238" width="38" height="24" rx="12" fill="#239120" fill-opacity=".18" stroke="#239120"/><text x="489.0" y="255" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">C#</text>
+<rect x="516" y="238" width="46" height="24" rx="12" fill="#d63aff" fill-opacity=".18" stroke="#d63aff"/><text x="539.0" y="255" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">JWT</text>
+</g>
+<g opacity="0" transform="translate(0,25)"><animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 25" to="0 0" begin="0.6s" dur="0.7s" fill="freeze"/>
+<clipPath id="cl4"><rect x="20" y="296" width="410" height="118" rx="12"/></clipPath>
+<rect x="20" y="296" width="410" height="118" rx="12" fill="url(#card)" stroke="url(#g)" stroke-width="2"/>
+<rect clip-path="url(#cl4)" x="-180" y="296" width="160" height="118" fill="url(#shine)"><animate attributeName="x" values="-180;680" dur="3.5s" begin="3.1s" repeatCount="indefinite"/></rect>
+<circle cx="44" cy="326" r="5" fill="#27c93f"><animate attributeName="r" values="5;8;5" dur="1.8s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.8s" begin="0.8s" repeatCount="indefinite"/></circle>
+<text x="60" y="332" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Building Management App</text>
+<text x="40" y="360" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">Mobile app for buildings &amp; facilities</text>
+<rect x="40" y="376" width="78" height="24" rx="12" fill="#02569B" fill-opacity=".18" stroke="#02569B"/><text x="79.0" y="393" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Flutter</text>
+<rect x="126" y="376" width="54" height="24" rx="12" fill="#0175C2" fill-opacity=".18" stroke="#0175C2"/><text x="153.0" y="393" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Dart</text>
+</g>
+<g opacity="0" transform="translate(0,25)"><animate attributeName="opacity" from="0" to="1" begin="0.75s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 25" to="0 0" begin="0.75s" dur="0.7s" fill="freeze"/>
+<clipPath id="cl5"><rect x="450" y="296" width="410" height="118" rx="12"/></clipPath>
+<rect x="450" y="296" width="410" height="118" rx="12" fill="url(#card)" stroke="url(#g)" stroke-width="2"/>
+<rect clip-path="url(#cl5)" x="250" y="296" width="160" height="118" fill="url(#shine)"><animate attributeName="x" values="250;1110" dur="3.5s" begin="3.5s" repeatCount="indefinite"/></rect>
+<circle cx="474" cy="326" r="5" fill="#27c93f"><animate attributeName="r" values="5;8;5" dur="1.8s" begin="1.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.8s" begin="1.0s" repeatCount="indefinite"/></circle>
+<text x="490" y="332" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Recipe App · Full-Stack</text>
+<text x="470" y="360" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">.NET recipe API with a Flutter frontend</text>
+<rect x="470" y="376" width="54" height="24" rx="12" fill="#512BD4" fill-opacity=".18" stroke="#512BD4"/><text x="497.0" y="393" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">.NET</text>
+<rect x="532" y="376" width="78" height="24" rx="12" fill="#02569B" fill-opacity=".18" stroke="#02569B"/><text x="571.0" y="393" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Flutter</text>
+</g>
+<g opacity="0" transform="translate(0,25)"><animate attributeName="opacity" from="0" to="1" begin="0.8999999999999999s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 25" to="0 0" begin="0.8999999999999999s" dur="0.7s" fill="freeze"/>
+<clipPath id="cl6"><rect x="20" y="434" width="410" height="118" rx="12"/></clipPath>
+<rect x="20" y="434" width="410" height="118" rx="12" fill="url(#card)" stroke="url(#g)" stroke-width="2"/>
+<rect clip-path="url(#cl6)" x="-180" y="434" width="160" height="118" fill="url(#shine)"><animate attributeName="x" values="-180;680" dur="3.5s" begin="3.9000000000000004s" repeatCount="indefinite"/></rect>
+<circle cx="44" cy="464" r="5" fill="#27c93f"><animate attributeName="r" values="5;8;5" dur="1.8s" begin="1.2000000000000002s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.8s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle>
+<text x="60" y="470" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Flutter HR App</text>
+<text x="40" y="498" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">HR management mobile app</text>
+<rect x="40" y="514" width="78" height="24" rx="12" fill="#02569B" fill-opacity=".18" stroke="#02569B"/><text x="79.0" y="531" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Flutter</text>
+<rect x="126" y="514" width="54" height="24" rx="12" fill="#8A2BE2" fill-opacity=".18" stroke="#8A2BE2"/><text x="153.0" y="531" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">GetX</text>
+</g>
+<g opacity="0" transform="translate(0,25)"><animate attributeName="opacity" from="0" to="1" begin="1.05s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 25" to="0 0" begin="1.05s" dur="0.7s" fill="freeze"/>
+<clipPath id="cl7"><rect x="450" y="434" width="410" height="118" rx="12"/></clipPath>
+<rect x="450" y="434" width="410" height="118" rx="12" fill="url(#card)" stroke="url(#g)" stroke-width="2"/>
+<rect clip-path="url(#cl7)" x="250" y="434" width="160" height="118" fill="url(#shine)"><animate attributeName="x" values="250;1110" dur="3.5s" begin="4.300000000000001s" repeatCount="indefinite"/></rect>
+<circle cx="474" cy="464" r="5" fill="#27c93f"><animate attributeName="r" values="5;8;5" dur="1.8s" begin="1.4000000000000001s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.8s" begin="1.4000000000000001s" repeatCount="indefinite"/></circle>
+<text x="490" y="470" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Portfolio</text>
+<text x="470" y="498" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">My personal portfolio website</text>
+<rect x="470" y="514" width="102" height="24" rx="12" fill="#c9a800" fill-opacity=".18" stroke="#c9a800"/><text x="521.0" y="531" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">JavaScript</text>
+<rect x="580" y="514" width="62" height="24" rx="12" fill="#149eca" fill-opacity=".18" stroke="#149eca"/><text x="611.0" y="531" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">React</text>
+</g>
+</svg>
