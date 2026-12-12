@@ -21,7 +21,7 @@
 <clipPath id="c6"><rect x="24" y="220" height="27" width="0"><animate attributeName="width" values="0;0;219;219;0" keyTimes="0;0.4383;0.5083;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
 <text clip-path="url(#c6)" x="28" y="240" font-family="Consolas,Menlo,monospace" font-size="16"><tspan fill="#27c93f" font-weight="bold">➜ </tspan><tspan fill="#61DAFB" font-weight="bold">~ </tspan><tspan fill="#e6edf3">./current_focus.sh</tspan></text>
 <clipPath id="c7"><rect x="24" y="247" height="27" width="0"><animate attributeName="width" values="0;0;483;483;0" keyTimes="0;0.5278;0.5472;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
-<text clip-path="url(#c7)" x="28" y="267" font-family="Consolas,Menlo,monospace" font-size="16" fill="#a5b4fc">AI-powered attendance  &amp;  health tracking systems</text>
+<text clip-path="url(#c7)" x="28" y="267" font-family="Consolas,Menlo,monospace" font-size="16" fill="#a5b4fc">Mine Accountant Pro  ·  Flutter finance app</text>
 <clipPath id="c8"><rect x="24" y="274" height="27" width="0"><animate attributeName="width" values="0;0;156;156;0" keyTimes="0;0.5972;0.6400;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
 <text clip-path="url(#c8)" x="28" y="294" font-family="Consolas,Menlo,monospace" font-size="16"><tspan fill="#27c93f" font-weight="bold">➜ </tspan><tspan fill="#61DAFB" font-weight="bold">~ </tspan><tspan fill="#e6edf3">echo $MOTTO</tspan></text>
 <clipPath id="c9"><rect x="24" y="301" height="27" width="0"><animate attributeName="width" values="0;0;565;565;0" keyTimes="0;0.6594;0.6789;0.97;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
