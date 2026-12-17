@@ -131,10 +131,6 @@ Source code is private.
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ribasmohaideen&bg_color=080F10&color=00F0FF&line=00F0FF&point=2563EB&area=true&area_color=00F0FF&hide_border=true&radius=14&custom_title=%2F%2F%20CONTRIBUTION%20ACTIVITY&title_color=00F0FF" width="100%" alt="Contribution activity"/>
-</p>
-
-<p align="center">
   <a href="mailto:ribasm2801@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0C1719?style=for-the-badge&logo=gmail&logoColor=00F0FF"/></a>
   <a href="https://ribasm2801.neocities.org"><img src="https://img.shields.io/badge/WEBSITE-0C1719?style=for-the-badge&logo=googlechrome&logoColor=00F0FF"/></a>
   <a href="https://www.linkedin.com/in/ribasmohaideen"><img src="https://img.shields.io/badge/LINKEDIN-0C1719?style=for-the-badge&logo=linkedin&logoColor=00F0FF"/></a>
