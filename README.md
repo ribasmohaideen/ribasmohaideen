@@ -20,7 +20,7 @@
 </p>
 
 <details>
-<summary><b>📱 Mine Accountant Pro: features and what's coming in 2.0</b></summary>
+<summary><b>📱 Mine Accountant Pro: features and what's new in 2.0</b></summary>
 <br/>
 
 <p align="center">
@@ -64,14 +64,14 @@
 
 </details>
 
-**🚧 Version 2.0 (in progress, not released yet)**
+**🧪 Version 2.0 (in closed testing on Google Play)**
 
 <p align="center">
   <img src="https://img.shields.io/badge/Version-2.0-2563EB?style=for-the-badge&labelColor=0C1719" alt="version 2.0"/>
-  <img src="https://img.shields.io/badge/Status-In%20Progress-F59E0B?style=for-the-badge&labelColor=0C1719" alt="in progress"/>
+  <img src="https://img.shields.io/badge/Status-Closed%20Testing-F59E0B?style=for-the-badge&labelColor=0C1719" alt="closed testing"/>
 </p>
 
-Currently working on the next version. What's coming:
+Approved by Google for closed testing on 24 Dec 2026. What's new:
 - Trips with friends: add expenses, split equally, by amount or by item, then settle up with the fewest payments and share the summary on WhatsApp
 - Voice entry (English, Hindi and Arabic)
 - Receipt scanning with on-device OCR (ML Kit), the image isn't stored
@@ -81,9 +81,10 @@ Currently working on the next version. What's coming:
 - Lent & borrowed tracking with WhatsApp reminders
 - Zakat calculator
 - Backup and restore using a file
+- No account needed: start with just an optional name, or continue with Google
 - Smaller things: month can start on salary day, daily reminder, no-spend streak, copy an entry, repeating payments list, in-app updates and an intro tour in 14 languages
 
-248 tests passing so far.
+253 tests passing. Planned for 2.1: document expiry reminders, a vehicle log and room sharing.
 
 </details>
 
@@ -115,10 +116,16 @@ A sales and repair management system for mobile phone shops. It's a single codeb
 - Tokens are tied to one shop, so another shop's API rejects them
 - Audit log for every change
 - React admin: login, settings, staff, roles, branches and branding
+- Public website for each shop, edited from the admin
+- Inventory per branch with IMEI tracking, purchases, suppliers and transfers
+- POS with split payments, discounts, returns and credit notes, plus A4 and 80mm invoices in three languages
+- Repairs from intake to delivery: estimates, parts from stock, warranty claims and a public tracking page with QR code
+- Customer profiles, pay later, expenses and a cash drawer for each branch
+- Sales, repair, stock, expense and staff reports with CSV export
 - English, Tamil and Arabic (RTL) in the API, web and Flutter app
-- 157 backend tests + 78 web tests, CI runs on every push
+- 502 backend tests + 299 web tests, CI runs on every push
 
-**Next up:** sales, repair jobs, per-employee reports and Docker deployment.
+**Next up:** more Flutter app screens for shop staff and Docker deployment.
 
 Source code is private.
 
