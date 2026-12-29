@@ -139,7 +139,8 @@ Source code is private.
 |---|---|---|---|
 | **PropertyZar (PZ Owner 2.0)** | Rental portfolio app for property owners: leases, rent due, work orders, payments with autopay and reports | Icanio Technologies | [Google Play](https://play.google.com/store/apps/details?id=com.propertyzar.owner2) |
 | **Duco Insure** | Motor insurance premium calculator with quotes to save and share, 10K+ downloads | Icanio Technologies | [Google Play](https://play.google.com/store/apps/details?id=com.duco.insure) |
-| **Fusion Business** | HR and business management app with attendance overview, projects and plans | – | [Google Play](https://play.google.com/store/apps/details?id=com.ranger.fusionmobile) |
+| **Fusion Business** | HR and business management app with attendance overview, projects and plans | Icanio Technologies | [Google Play](https://play.google.com/store/apps/details?id=com.ranger.fusionmobile) |
+| **PluginLive** | Job onboarding platform | Icanio Technologies | – |
 | **PackMeal** | Meal ordering app | Al Barakah Holdings | – |
 | **Enterprise Ticket Management** | Backend system for support tickets, with JWT and role-based access | Rafik El Khoury & Partners | – |
 
