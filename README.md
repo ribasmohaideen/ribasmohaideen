@@ -30,7 +30,7 @@
   <img src="https://img.shields.io/badge/Category-Finance-2563EB?style=for-the-badge&labelColor=0C1719" alt="finance"/>
 </p>
 
-<p align="center"><b>Personal &amp; family finance manager — offline-first, private, and built to look ahead.</b></p>
+<p align="center"><b>Personal &amp; family finance manager — offline-first, private, and built to look ahead.</b><br/>My own app, designed, built and published by me.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Flutter-0C1719?style=flat-square&logo=flutter&logoColor=22D3EE"/>
@@ -97,7 +97,7 @@ Approved by Google for closed testing on 24 Dec 2026. What's new:
   <img src="https://img.shields.io/badge/Started-Dec%202026-0E7490?style=for-the-badge&labelColor=0C1719" alt="started"/>
 </p>
 
-A sales and repair management system for mobile phone shops. It's a single codebase, and each shop gets its own deployment (API, website, database and storage). Shop name, logo and colors come from settings, so adding a new shop doesn't need any code changes.
+A freelance project: a sales and repair management system for mobile phone shops. It's a single codebase, and each shop gets its own deployment (API, website, database and storage). Shop name, logo and colors come from settings, so adding a new shop doesn't need any code changes.
 
 <p align="center">
   <img src="https://img.shields.io/badge/.NET%2011-0C1719?style=flat-square&logo=dotnet&logoColor=A78BFA"/>
@@ -140,6 +140,8 @@ Source code is private.
 | **PropertyZar (PZ Owner 2.0)** | Rental portfolio app for property owners: leases, rent due, work orders, payments with autopay and reports | Icanio Technologies | [Google Play](https://play.google.com/store/apps/details?id=com.propertyzar.owner2) |
 | **Duco Insure** | Motor insurance premium calculator with quotes to save and share, 10K+ downloads | Icanio Technologies | [Google Play](https://play.google.com/store/apps/details?id=com.duco.insure) |
 | **Fusion Business** | HR and business management app with attendance overview, projects and plans | – | [Google Play](https://play.google.com/store/apps/details?id=com.ranger.fusionmobile) |
+| **PackMeal** | Meal ordering app | Al Barakah Holdings | – |
+| **Enterprise Ticket Management** | Backend system for support tickets, with JWT and role-based access | Rafik El Khoury & Partners | – |
 
 These apps belong to their companies, so the source code is not public.
 
