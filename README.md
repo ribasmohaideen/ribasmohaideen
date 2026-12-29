@@ -131,6 +131,20 @@ Source code is private.
 
 </details>
 
+<details>
+<summary><b>🏢 Company projects: apps I worked on</b></summary>
+<br/>
+
+| App | What it does | Where | Link |
+|---|---|---|---|
+| **PropertyZar (PZ Owner 2.0)** | Rental portfolio app for property owners: leases, rent due, work orders, payments with autopay and reports | Icanio Technologies | [Google Play](https://play.google.com/store/apps/details?id=com.propertyzar.owner2) |
+| **Duco Insure** | Motor insurance premium calculator with quotes to save and share, 10K+ downloads | Icanio Technologies | [Google Play](https://play.google.com/store/apps/details?id=com.duco.insure) |
+| **Fusion Business** | HR and business management app with attendance overview, projects and plans | – | [Google Play](https://play.google.com/store/apps/details?id=com.ranger.fusionmobile) |
+
+These apps belong to their companies, so the source code is not public.
+
+</details>
+
 <br/>
 
 <p align="center">
